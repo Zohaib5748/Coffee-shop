@@ -2,7 +2,7 @@
 
 A multi-page website for **The Brew & Beyond**, a small neighbourhood cafe in Faisalabad, Pakistan. Built with plain **HTML and CSS only** (no JavaScript, no frameworks) for the Information & Communication Technology (ICT) course project at FAST-NUCES, Faisalabad-Chiniot Campus.
 
-![Cafe interior](images/cafe-interior.png)
+![Cafe interior](Brew%20%26%20Beyond%20Cafe%20Interior.png)
 
 ## Pages
 
