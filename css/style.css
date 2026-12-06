@@ -681,3 +681,27 @@ main.container {
         padding: 22px;
     }
 }
+/* Simple color-name version for Find Us / Alt Section & Map Frame */
+.section.alt {
+    background: linear-gradient(180deg, bisque 0%, linen 100%);
+    border-top: 1px solid tan;
+    border-bottom: 1px solid tan;
+}
+
+.section.alt .section-title {
+    color: saddlebrown;
+    margin-bottom: 18px;
+}
+
+.map {
+    border: 3px solid tan;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px #f7ede0;
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
