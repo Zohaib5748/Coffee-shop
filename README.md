@@ -78,7 +78,7 @@ Instructor: Maam Areesha Faisal
 
 - GitHub repository: https://github.com/Zohaib5748/Coffee-shop
 - Live Link: https://zohaib5748.github.io/Coffee-shop/
-- LinkedIn post: [link]
+- LinkedIn post: https://lnkd.in/p/djAR-2qE
 
 ## Credits
 
